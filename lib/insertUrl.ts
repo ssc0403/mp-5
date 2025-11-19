@@ -13,8 +13,8 @@ export default async function insertUrl( entry : ShortcutProps ) : Promise<strin
     // URL validation
     if (!url || !shortcut) {
         return "Missing URL or Shortcut";
-    } else if (url.startsWith("TODO")) {
-        return "Invalid URL: No looping";
+    } else if (url.startsWith("https://mp-5-2dn15e3sr-shepherds-projects-54be64df.vercel.app/")) {
+        return "Invalid URL: No looping!";
     } else if (encodeURI(shortcut) !== encodeURI(shortcut)) {
         return "Invalid shortcut";
     }

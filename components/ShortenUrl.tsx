@@ -68,7 +68,7 @@ export default function ShortenUrl() {
                         <input
                             placeholder="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
                             name="url"
-                            required
+                            required={true}
                             value={url}
                             disabled={isLoading}
                             className={"font-light border px-3 py-2 rounded-sm text-blue-950 w-full"}
